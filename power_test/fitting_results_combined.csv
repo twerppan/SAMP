@@ -1,0 +1,3 @@
+﻿Device,Best Fit,Equation,R^2
+Orin Nano,power,y = 7.90e-25 * x^2.27e+00 + 7.31e+03,0.947038582392628
+Orin NX,power,y = 1.50e-19 * x^1.84e+00 + 8.98e+03,0.9786763880953594
